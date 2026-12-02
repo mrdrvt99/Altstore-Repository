@@ -221,6 +221,8 @@ jobs:
                           "size":                 size,
                           "type":                 1
                       }
+                      if current and "appPermissions" in current:
+                          new_entry["appPermissions"] = current["appPermissions"]
 
                       all_by_name[base_name] = new_entry
                       print(f"Updated {base_name} → YTMusic {ytm_version} ({tag})")
