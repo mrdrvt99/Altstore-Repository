@@ -25,18 +25,15 @@
       "screenshotURLs": [],
       "appPermissions": {
         "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.declared-age-range",
-          "com.apple.developer.storekit.request-data",
-          "com.apple.developer.device-information.user-assigned-device-name",
-          "com.apple.developer.group-session",
-          "keychain-access-groups",
-          "com.apple.developer.networking.multicast",
           "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
           "com.apple.developer.siri",
-          "com.apple.developer.networking.wifi-info"
+		  "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+		  "com.apple.developer.networking.multicast"
         ],
         "privacy": {
           "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",

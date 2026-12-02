@@ -25,13 +25,15 @@
       "screenshotURLs": [],
       "appPermissions": {
         "entitlements": [
-          "com.apple.security.application-groups",
+          "aps-environment",
           "com.apple.developer.associated-domains",
-          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
-          "com.apple.developer.storekit.request-data",
+          "com.apple.security.application-groups",
           "keychain-access-groups",
-          "com.apple.developer.networking.multicast",
-          "com.apple.developer.networking.wifi-info"
+          "com.apple.developer.siri",
+		  "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+		  "com.apple.developer.networking.multicast"
         ],
         "privacy": {
           "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
