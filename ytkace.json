@@ -15,11 +15,11 @@
       "subtitle": "YTKACE",
       "category": "photo-video",
       "version": "21.47.6",
-      "versionDate": "2026-11-23T00:16:17Z",
+      "versionDate": "2026-12-02T20:58:59Z",
       "versionDescription": "21.47.6",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa4/YTKACE_21.47.6_1.1.9.ipa",
-      "size": 138754456,
-      "localizedDescription": "YouTube 21.47.6 | YTKACE_21.47.6_1.1.9\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.1.9 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.1.9)\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 📺 Functional YT Cast \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - 🆕 `YTLowContrastMode` tweak, enabled by default.\r\n> - 📦 `YTHoldForSpeed` `YTNativeShare` and  `Return-YouTube-Dislikes` are inside YTKACE\r\n> - 🫧 Enable Liquid Glass in YTKACE settings.\r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.47.6_1.2.0.ipa",
+      "size": 138861124,
+      "localizedDescription": "YouTube 21.47.6 | YTKACE_21.47.6_1.2.0\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.0 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.0)\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 📺 Functional YT Cast \r\n> - 🆕 `YTLowContrastMode` tweak\r\n> - 📦 `YTHoldForSpeed` `YTNativeShare` and  `Return-YouTube-Dislikes` are inside YTKACE\r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - 🔨 Set Liquid Glass to YT default.\r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
       "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
       "tintColor": "FF0000",
       "screenshotURLs": [],
@@ -48,18 +48,18 @@
       "versions": [
         {
           "version": "21.47.6",
-          "date": "2026-11-23T00:16:17Z",
-          "localizedDescription": "YouTube 21.47.6 | YTKACE_21.47.6_1.1.9\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.1.9 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.1.9)\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 📺 Functional YT Cast \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - 🆕 `YTLowContrastMode` tweak, enabled by default.\r\n> - 📦 `YTHoldForSpeed` `YTNativeShare` and  `Return-YouTube-Dislikes` are inside YTKACE\r\n> - 🫧 Enable Liquid Glass in YTKACE settings.\r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa4/YTKACE_21.47.6_1.1.9.ipa",
-          "size": 138754456,
+          "date": "2026-12-02T20:58:59Z",
+          "localizedDescription": "YouTube 21.47.6 | YTKACE_21.47.6_1.2.0\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.0 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.0)\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 📺 Functional YT Cast \r\n> - 🆕 `YTLowContrastMode` tweak\r\n> - 📦 `YTHoldForSpeed` `YTNativeShare` and  `Return-YouTube-Dislikes` are inside YTKACE\r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - 🔨 Set Liquid Glass to YT default.\r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa2/YTKACE_21.47.6_1.2.0.ipa",
+          "size": 138861124,
           "minOSVersion": "17.0"
         },
         {
           "version": "21.33.6",
-          "date": "2026-11-23T00:20:31Z",
-          "localizedDescription": "YouTube 21.33.6 | YTKACE_21.33.6_1.1.9\n\n### iOS16+ Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.1.9 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.1.9)\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 📺 Functional YT Cast \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - 🆕 `YTLowContrastMode` tweak, enabled by default.\r\n> - 📦 `YTHoldForSpeed` `YTNativeShare` and  `Return-YouTube-Dislikes` are inside YTKACE.\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> - `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa1/YTKACE_21.33.6_1.1.9.ipa",
-          "size": 129275537,
+          "date": "2026-12-02T20:57:35Z",
+          "localizedDescription": "YouTube 21.33.6 | YTKACE_21.33.6_1.2.0\n\n### iOS16+ Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.2.0 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.2.0)\r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 📺 Functional YT Cast \r\n> - 🆕 `YTLowContrastMode` tweak\r\n> - 📦 `YTHoldForSpeed` `YTNativeShare` and  `Return-YouTube-Dislikes` are inside YTKACE.\r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> - `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa1/YTKACE_21.33.6_1.2.0.ipa",
+          "size": 129382208,
           "minOSVersion": "16.0"
         }
       ]
