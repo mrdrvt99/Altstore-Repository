@@ -27,7 +27,8 @@
           "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
           "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast"
+          "com.apple.developer.networking.multicast",
+		  "get-task-allow"
         ],
         "privacy": {
           "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
@@ -64,7 +65,8 @@
           "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
           "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast"
+          "com.apple.developer.networking.multicast",
+		  "get-task-allow"
         ],
         "privacy": {
           "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
@@ -101,7 +103,8 @@
           "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
           "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast"
+          "com.apple.developer.networking.multicast",
+		  "get-task-allow"
         ],
         "privacy": {
           "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
@@ -138,7 +141,8 @@
           "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
           "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast"
+          "com.apple.developer.networking.multicast",
+		  "get-task-allow"
         ],
         "privacy": {
           "NSCameraUsageDescription": "Used to record and upload videos to YouTube.",
@@ -175,7 +179,8 @@
           "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
           "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.networking.multicast"
+          "com.apple.developer.networking.multicast",
+		  "get-task-allow"
         ],
         "privacy": {
           "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
