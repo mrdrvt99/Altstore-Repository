@@ -14,12 +14,12 @@
       "developerName": "dayanch96",
       "subtitle": "YTMusicUltimate",
       "category": "music",
-      "version": "9.47.2",
-      "versionDate": "2026-11-23T02:41:12Z",
-      "versionDescription": "9.47.2",
-      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa46/YTMusicUltimate_9.47.2_2.4.1.ipa",
-      "size": 109060371,
-      "localizedDescription": "YTMusicUltimate 9.47.2 | YTMusic 2.4.1 | YTMusicUltimate_9.47.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
+      "version": "9.49.2",
+      "versionDate": "2026-12-06T20:15:04Z",
+      "versionDescription": "9.49.2",
+      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa47/YTMusicUltimate_9.49.2_2.4.1.ipa",
+      "size": 108787405,
+      "localizedDescription": "YTMusicUltimate 9.49.2 | YTMusic 2.4.1 | YTMusicUltimate_9.49.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
       "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTubeMusic.png",
       "tintColor": "FF0000",
       "screenshotURLs": [],
@@ -34,7 +34,7 @@
           "com.apple.developer.usernotifications.time-sensitive",
           "com.apple.developer.usernotifications.communication",
           "com.apple.developer.networking.multicast",
-		  "get-task-allow"
+          "get-task-allow"
         ],
         "privacy": {
           "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
@@ -44,11 +44,11 @@
       },
       "versions": [
         {
-          "version": "9.47.2",
-          "date": "2026-11-23T02:41:12Z",
-          "localizedDescription": "YTMusicUltimate 9.47.2 | YTMusic 2.4.1 | YTMusicUltimate_9.47.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
-          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa46/YTMusicUltimate_9.47.2_2.4.1.ipa",
-          "size": 109060371,
+          "version": "9.49.2",
+          "date": "2026-12-06T20:15:04Z",
+          "localizedDescription": "YTMusicUltimate 9.49.2 | YTMusic 2.4.1 | YTMusicUltimate_9.49.2_2.4.1\n\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
+          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa47/YTMusicUltimate_9.49.2_2.4.1.ipa",
+          "size": 108787405,
           "minOSVersion": "17.0"
         }
       ]
