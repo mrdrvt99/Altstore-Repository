@@ -120,7 +120,7 @@ def main():
         app = {
             "name": APP_NAME,
             "bundleIdentifier": BUNDLE_IDENTIFIER,
-            "developerName": "itzzace",
+            "developerName": "itzzace0",
             "subtitle": APP_NAME,
             "category": "music",
             "version": tweak_version,
@@ -153,7 +153,7 @@ def main():
     app.update(
         {
             "bundleIdentifier": BUNDLE_IDENTIFIER,
-            "developerName": "itzzace",
+            "developerName": "itzzace0",
             "subtitle": APP_NAME,
             "category": "music",
             "version": tweak_version,
