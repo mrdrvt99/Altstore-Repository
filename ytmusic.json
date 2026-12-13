@@ -2,8 +2,8 @@
   "name": "YTMusicUltimate",
   "identifier": "com.mrdrvt99.ytm",
   "apiVersion": "v2",
-  "subtitle": "Automated YTMusicUltimate IPA builds",
-  "description": "AltStore/SideStore/Feather source for YTMusicUltimate. No ads, background playback, and more.",
+  "subtitle": "Automated YTMusicUltimate and YTMACE IPA builds",
+  "description": "AltStore/SideStore/Feather source for YTMusicUltimate and YTMACE.",
   "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTubeMusic.png",
   "website": "https://github.com/mrdrvt99/Altstore-Repository",
   "sourceURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytmusic.json",
@@ -52,6 +52,51 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "YTMACE",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "mrdrvt99",
+      "subtitle": "YTMACE",
+      "category": "music",
+      "version": "0.1.3",
+      "versionDate": "2026-12-13T00:10:05Z",
+      "versionDescription": "YTMACE 0.1.3 | YouTube Music 9.49.2",
+      "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.1.3/YTMACE_0.1.3_YouTubeMusic_9.49.2.ipa",
+      "size": 104812726,
+      "localizedDescription": "YTMACE 0.1.3 | YouTube Music 9.49.2 | YTMACE_0.1.3_YouTubeMusic_9.49.2\n\n⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Light theme: choose Dark, Light or Follow System in Appearance\n• Picture in Picture for videos (Player › Playback)\n• Volume Boost: go past 100% with the volume bar or a side swipe\n• Swipe on the artwork to change volume or brightness\n• Settings are split into Playback & Ads, Player, Downloads and Appearance\n\nFixed:\n• Downloads work again on accounts with a Premium trial\n• The \"ad-free music\" banner on Home is hidden with Block Premium Prompts\n\nThe IPA is built on YouTube Music 9.49 and needs iOS 17 or newer.",
+      "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
+      "tintColor": "FF0000",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.3",
+          "date": "2026-12-13T00:10:05Z",
+          "localizedDescription": "YTMACE 0.1.3 | YouTube Music 9.49.2 | YTMACE_0.1.3_YouTubeMusic_9.49.2\n\n⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Light theme: choose Dark, Light or Follow System in Appearance\n• Picture in Picture for videos (Player › Playback)\n• Volume Boost: go past 100% with the volume bar or a side swipe\n• Swipe on the artwork to change volume or brightness\n• Settings are split into Playback & Ads, Player, Downloads and Appearance\n\nFixed:\n• Downloads work again on accounts with a Premium trial\n• The \"ad-free music\" banner on Home is hidden with Block Premium Prompts\n\nThe IPA is built on YouTube Music 9.49 and needs iOS 17 or newer.",
+          "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.1.3/YTMACE_0.1.3_YouTubeMusic_9.49.2.ipa",
+          "size": 104812726,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.security.application-groups",
+          "keychain-access-groups",
+          "com.apple.developer.siri",
+          "com.apple.developer.coremedia.allow-alternate-video-decoder-selection",
+          "com.apple.developer.usernotifications.time-sensitive",
+          "com.apple.developer.usernotifications.communication",
+          "com.apple.developer.networking.multicast",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Allows access to Apple Music for background playback and media features.",
+          "NSBluetoothPeripheralUsageDescription": "Used for connecting to Bluetooth headphones and audio devices.",
+          "NSLocalNetworkUsageDescription": "Used to discover and cast audio to devices on your local network."
+        }
+      }
     }
   ],
   "news": []
