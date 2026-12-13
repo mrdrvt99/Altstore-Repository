@@ -42,6 +42,7 @@ jobs:
 
           YT_REPO  = 'mrdrvt99/YouProEXTRA'
           YTM_REPO = 'mrdrvt99/YTMusicUltimate'
+          YTMACE_REPO = 'mrdrvt99/ytmace'
 
           TAG_TO_INFO = {
               'ytl-ipa':         ("YoutubePlus (YTLite)", "YTLite",       "dayanch96"),
@@ -60,6 +61,7 @@ jobs:
               "YouPro",
               "YouMod",
               "YTMusicUltimate",
+              "YTMACE",
           ]
 
           updated = []
@@ -234,6 +236,79 @@ jobs:
               print("No published YTMusicUltimate release found.")
               failed.append("YTMusicUltimate: no release")
 
+          ytmace_releases = fetch_all_releases(YTMACE_REPO, max_pages=2)
+          ytmace_release = next(
+              (
+                  release for release in ytmace_releases
+                  if not release.get('draft')
+                  and not release.get('prerelease')
+                  and any(asset.get('name', '').lower().endswith('.ipa') for asset in release.get('assets', []))
+              ),
+              None,
+          )
+
+          if ytmace_release:
+              ipa_asset = next(
+                  asset for asset in ytmace_release.get('assets', [])
+                  if asset.get('name', '').lower().endswith('.ipa')
+              )
+              ipa_name = ipa_asset['name']
+              version_match = re.fullmatch(
+                  r'YTMACE_(\d+(?:\.\d+)+)_YouTubeMusic_(\d+(?:\.\d+)+)\.ipa',
+                  ipa_name,
+                  flags=re.IGNORECASE,
+              )
+              if not version_match:
+                  print(f"::error::Unexpected YTMACE IPA filename: {ipa_name}")
+                  failed.append("YTMACE: invalid IPA filename")
+              else:
+                  tweak_version, ytm_version = version_match.groups()
+                  published_at = ytmace_release.get('published_at')
+                  if not published_at:
+                      print("::error::YTMACE release has no published_at timestamp")
+                      failed.append("YTMACE: missing release date")
+                  else:
+                      date_str = published_at[:19] + "Z"
+                      release_body = (ytmace_release.get('body') or '').strip()
+                      loc_desc = (
+                          f"YTMACE {tweak_version} | YouTube Music {ytm_version} | "
+                          f"{ipa_name.removesuffix('.ipa')}"
+                      )
+                      if release_body:
+                          loc_desc += f"\n\n{release_body}"
+
+                      base_name = "YTMACE"
+                      current = all_by_name.get(base_name)
+                      download_url = ipa_asset['browser_download_url']
+                      if not FORCE and current and current.get('downloadURL') == download_url:
+                          print(f"{base_name} already up to date.")
+                          skipped.append(base_name)
+                      else:
+                          new_entry = {
+                              "name": base_name,
+                              "bundleIdentifier": "com.google.ios.youtubemusic",
+                              "developerName": "mrdrvt99",
+                              "version": ytm_version,
+                              "versionDate": date_str,
+                              "versionDescription": ytm_version,
+                              "downloadURL": download_url,
+                              "localizedDescription": loc_desc,
+                              "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
+                              "tintColor": "FF0000",
+                              "isLanZouCloud": 0,
+                              "size": ipa_asset['size'],
+                              "type": 1,
+                          }
+                          permissions_source = current or all_by_name.get("YTMusicUltimate")
+                          if permissions_source and "appPermissions" in permissions_source:
+                              new_entry["appPermissions"] = permissions_source["appPermissions"]
+                          all_by_name[base_name] = new_entry
+                          print(f"Updated {base_name} → YTMACE {tweak_version} / YouTube Music {ytm_version} ({ytmace_release['tag_name']})")
+                          updated.append(base_name)
+          else:
+              print("No published YTMACE release with an IPA asset found.")
+              failed.append("YTMACE: no release with IPA")
+
           data['apps'] = [all_by_name[n] for n in ORDER if n in all_by_name]
 
           with open('apps.json', 'w') as f:
@@ -256,7 +331,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore(altstore): sync latest YouProEXTRA & YTMusicUltimate"
+            git commit -m "chore(altstore): sync latest app releases"
             git pull --rebase
             git push
             echo "Changes committed and pushed."

@@ -23,7 +23,7 @@ https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/youmod.json
 ```
 https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytkace.json
 ```
-### YTMusicUltimate
+### YTMusicUltimate / YTMACE
 ```
 https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytmusic.json
 ```
