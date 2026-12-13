@@ -287,7 +287,10 @@ jobs:
           with open('ytmusic.json', 'r') as f:
               ytm_data = json.load(f)
 
-          ytm_app = ytm_data['apps'][0]
+          ytm_app = next((app for app in ytm_data['apps'] if app.get('name') == 'YTMusicUltimate'), None)
+          if ytm_app is None:
+              print('YTMusicUltimate entry not found in ytmusic.json.')
+              sys.exit(1)
 
           matches = re.findall(r'(\d+\.\d+(?:\.\d+)?)', ipa_name)
           if len(matches) >= 2:
@@ -331,6 +334,12 @@ jobs:
           print(f"ytmusic.json updated: YTMusicUltimate {tweak_version} → YTMusic {ytm_version} ({tag})")
           PYEOF
 
+      - name: Sync YTMACE release into ytmusic.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ github.event.inputs.force == 'true' && 'true' || 'false' }}
+        run: python3 scripts/sync_ytmace.py
+
       - name: Commit and Push changed source files
         run: |
           git config user.name  "github-actions[bot]"
@@ -339,7 +348,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes — nothing to commit."
           else
-            git commit -m "chore(altstore): sync latest releases from YouProEXTRA & YTMusicUltimate"
+            git commit -m "chore(altstore): sync latest app releases"
             git pull --rebase
             git push
             echo "Source files committed and pushed."
