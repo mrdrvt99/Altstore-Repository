@@ -211,7 +211,7 @@ jobs:
                       new_entry = {
                           "name":                 base_name,
                           "bundleIdentifier":     "com.google.ios.youtubemusic",
-                          "developerName":        "mrdrvt99",
+                          "developerName":        "dayanch96",
                           "version":              ytm_version,
                           "versionDate":          date_str,
                           "versionDescription":   ytm_version,
@@ -287,7 +287,7 @@ jobs:
                           new_entry = {
                               "name": base_name,
                               "bundleIdentifier": "com.google.ios.youtubemusic",
-                              "developerName": "mrdrvt99",
+                              "developerName": "itzzace0",
                               "version": ytm_version,
                               "versionDate": date_str,
                               "versionDescription": ytm_version,
