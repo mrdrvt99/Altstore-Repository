@@ -15,10 +15,10 @@
       "subtitle": "YTMusicUltimate",
       "category": "music",
       "version": "9.50.2",
-      "versionDate": "2026-12-13T21:13:01Z",
+      "versionDate": "2026-12-14T00:48:02Z",
       "versionDescription": "9.50.2",
-      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa48/YTMusicUltimate_9.50.2_2.4.1.ipa",
-      "size": 109149922,
+      "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa54/YTMusicUltimate_9.50.2_2.4.1.ipa",
+      "size": 109153784,
       "localizedDescription": "YTMusicUltimate 9.50.2 | YTMusic 2.4.1 | YTMusicUltimate_9.50.2_2.4.1\n\n> [!WARNING]\r\n> - Tweak is outdated by now, so expect bugs and glitches. or use YTMACE instead. \r\n\r\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
       "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTubeMusic.png",
       "tintColor": "FF0000",
@@ -45,10 +45,10 @@
       "versions": [
         {
           "version": "9.50.2",
-          "date": "2026-12-13T21:13:01Z",
+          "date": "2026-12-14T00:48:02Z",
           "localizedDescription": "YTMusicUltimate 9.50.2 | YTMusic 2.4.1 | YTMusicUltimate_9.50.2_2.4.1\n\n> [!WARNING]\r\n> - Tweak is outdated by now, so expect bugs and glitches. or use YTMACE instead. \r\n\r\n> [!NOTE]\r\n> ### Extra tweaks:\r\n> - Return YouTubeMusic Dislikes\r\n> - YTMABConfig\r\n>\r\n- - -\r\n> [!IMPORTANT]\r\n> - YouMusicPiP and VolumeBoostYT are only available in custom build.\r\n> - iOS14+ build is available in releases page",
-          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa48/YTMusicUltimate_9.50.2_2.4.1.ipa",
-          "size": 109149922,
+          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa54/YTMusicUltimate_9.50.2_2.4.1.ipa",
+          "size": 109153784,
           "minOSVersion": "17.0"
         }
       ]
