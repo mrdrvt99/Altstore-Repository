@@ -15,11 +15,11 @@
       "subtitle": "YouMod",
       "category": "photo-video",
       "version": "21.50.4",
-      "versionDate": "2026-12-13T22:24:56Z",
+      "versionDate": "2026-12-17T00:07:22Z",
       "versionDescription": "21.50.4",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.50.4_2.0.0.ipa",
-      "size": 138358228,
-      "localizedDescription": "YouTube 21.50.4 | YouMod_21.50.4_2.0.0\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝[v2.0.0 release notes](https://github.com/Tonwalter888/YouMod/releases/tag/v2.0.0)\r\n> - 🫧 Liquid Glass Support\r\n> - ❕ Restart app after first launch\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.50.4_2.1.ipa",
+      "size": 161246209,
+      "localizedDescription": "YouTube 21.50.4 | YouMod_21.50.4_2.1\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝no release notes yet. pre release build\r\n> - 🫧 Liquid Glass and iPhone Duo Support\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
       "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
       "tintColor": "FF0000",
       "screenshotURLs": [],
@@ -49,26 +49,26 @@
       "versions": [
         {
           "version": "21.50.4",
-          "date": "2026-12-13T22:24:56Z",
-          "localizedDescription": "YouTube 21.50.4 | YouMod_21.50.4_2.0.0\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝[v2.0.0 release notes](https://github.com/Tonwalter888/YouMod/releases/tag/v2.0.0)\r\n> - 🫧 Liquid Glass Support\r\n> - ❕ Restart app after first launch\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.50.4_2.0.0.ipa",
-          "size": 138358228,
+          "date": "2026-12-17T00:07:22Z",
+          "localizedDescription": "YouTube 21.50.4 | YouMod_21.50.4_2.1\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝no release notes yet. pre release build\r\n> - 🫧 Liquid Glass and iPhone Duo Support\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.50.4_2.1.ipa",
+          "size": 161246209,
           "minOSVersion": "17.0"
         },
         {
           "version": "21.33.6",
-          "date": "2026-11-23T00:23:41Z",
-          "localizedDescription": "YouTube 21.33.6 | YouMod_21.33.6_2.0.0\n\n### iOS16+ Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝[v2.0.0 release notes](https://github.com/Tonwalter888/YouMod/releases/tag/v2.0.0)\r\n> - ❕ Restart app after first launch\r\n> - 🆕 `YTLowContrastMode` tweak, enabled by default.\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa1/YouMod_21.33.6_2.0.0.ipa",
-          "size": 126548816,
+          "date": "2026-12-17T00:10:46Z",
+          "localizedDescription": "YouTube 21.33.6 | YouMod_21.33.6_2.1\n\n### iOS16+ Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝no release notes yet. pre release build\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.33.6_2.1.ipa",
+          "size": 149449418,
           "minOSVersion": "16.0"
         },
         {
           "version": "20.21.6",
-          "date": "2026-12-13T22:52:21Z",
-          "localizedDescription": "YouTube 20.21.6 | YouMod_20.21.6_2.0.0\n\n### iOS15+ Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝[v2.0.0 release notes](https://github.com/Tonwalter888/YouMod/releases/tag/v2.0.0)\r\n> - ❕ Restart app after first launch\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT`",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa0/YouMod_20.21.6_2.0.0.ipa",
-          "size": 106866026,
+          "date": "2026-12-17T00:20:14Z",
+          "localizedDescription": "YouTube 20.21.6 | YouMod_20.21.6_2.1\n\n### iOS15+ Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝no release notes yet, pre-release build\r\n>\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa1/YouMod_20.21.6_2.1.ipa",
+          "size": 129752848,
           "minOSVersion": "15.0"
         }
       ]
