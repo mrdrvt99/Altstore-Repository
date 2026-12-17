@@ -122,14 +122,14 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Tonwalter888",
       "version": "21.50.4",
-      "versionDate": "2026-12-13T22:24:56Z",
+      "versionDate": "2026-12-17T00:07:22Z",
       "versionDescription": "21.50.4",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa2/YouMod_21.50.4_2.0.0.ipa",
-      "localizedDescription": "[YouMod] YouTube 21.50.4 | YouMod_21.50.4_2.0.0\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝[v2.0.0 release notes](https://github.com/Tonwalter888/YouMod/releases/tag/v2.0.0)\r\n> - 🫧 Liquid Glass Support\r\n> - ❕ Restart app after first launch\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTHoldForSpeed` `YTNativeShare` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youmod-ipa3/YouMod_21.50.4_2.1.ipa",
+      "localizedDescription": "[YouMod] YouTube 21.50.4 | YouMod_21.50.4_2.1\n\n### Latest Release, ENJOY!!\r\n\r\n> [!NOTE]\r\n> - 📝no release notes yet. pre release build\r\n> - 🫧 Liquid Glass and iPhone Duo Support\r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode`\r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)` `VolumeBoostYT` \r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
       "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
       "tintColor": "FF0000",
       "isLanZouCloud": 0,
-      "size": 138358228,
+      "size": 161246209,
       "type": 1,
       "appPermissions": {
         "entitlements": [
