@@ -63,7 +63,7 @@
       "versionDate": "2026-12-13T21:46:08Z",
       "versionDescription": "YTMACE 0.1.4 | YouTube Music 9.50.2",
       "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.1.4/YTMACE_0.1.4_YouTubeMusic_9.50.2.ipa",
-      "size": 105250290,
+      "size": 105265274,
       "localizedDescription": "YTMACE 0.1.4 | YouTube Music 9.50.2 | YTMACE_0.1.4_YouTubeMusic_9.50.2\n\n⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Built on YouTube Music 9.50\n• Pause and resume downloads from the Downloads list\n• Start From Beginning: play downloads from the start (Downloads settings)\n• YTMACE Compact tab bar option (Liquid Glass › Tab Bar)\n• Explore can be added as a tab (Tabs)\n• Upgrade tab is hidden by default\n• Cast to TVs on sideloaded installs\n\nFixed:\n• Liked Music downloads only got about 20 songs\n• Tab bar is black with OLED on\n• Removed the YouTube tab bar option, which was broken\n\nThe IPA is built on YouTube Music 9.50 and needs iOS 17 or newer.",
       "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
       "tintColor": "FF0000",
@@ -74,7 +74,7 @@
           "date": "2026-12-13T21:46:08Z",
           "localizedDescription": "YTMACE 0.1.4 | YouTube Music 9.50.2 | YTMACE_0.1.4_YouTubeMusic_9.50.2\n\n⚠️ This is an early build and may have bugs. Please report anything that breaks.\n\nWhat's new:\n• Built on YouTube Music 9.50\n• Pause and resume downloads from the Downloads list\n• Start From Beginning: play downloads from the start (Downloads settings)\n• YTMACE Compact tab bar option (Liquid Glass › Tab Bar)\n• Explore can be added as a tab (Tabs)\n• Upgrade tab is hidden by default\n• Cast to TVs on sideloaded installs\n\nFixed:\n• Liked Music downloads only got about 20 songs\n• Tab bar is black with OLED on\n• Removed the YouTube tab bar option, which was broken\n\nThe IPA is built on YouTube Music 9.50 and needs iOS 17 or newer.",
           "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.1.4/YTMACE_0.1.4_YouTubeMusic_9.50.2.ipa",
-          "size": 105250290,
+          "size": 105265274,
           "minOSVersion": "17.0"
         },
         {
