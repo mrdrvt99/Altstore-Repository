@@ -46,14 +46,14 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "itzzace0",
       "version": "21.51.1",
-      "versionDate": "2026-12-21T20:43:42Z",
+      "versionDate": "2026-12-22T20:47:35Z",
       "versionDescription": "21.51.1",
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa3/YTKACE_21.51.1_1.3.0.ipa",
-      "localizedDescription": "[YTKACE] YouTube 21.51.1 | YTKACE_21.51.1_1.3.0\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.3.0 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.3.0)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTUHD` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/ytkace-ipa3/YTKACE_21.51.1_1.3.1.ipa",
+      "localizedDescription": "[YTKACE] YouTube 21.51.1 | YTKACE_21.51.1_1.3.1\n\n### Latest Release, ENJOY!!\r\n#### A YouTube enhancer for iOS with downloads, iSponsorBlock, DeArrow, player controls, and interface customization.\r\n> [!NOTE]\r\n> - 📝[v1.3.1 release notes](https://github.com/itzzace/ytkace/releases/tag/v1.3.1)\r\n> - 📺 Functional YT Cast \r\n> - 🔽Set Download Button to Both in settings to enable Downloads. \r\n> - 🔨 Full reinstall is recommended if there's glitches/black screens. \r\n>\r\n> - - -\r\n>\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTUHD` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTweaks` `YTLowContrastMode` \r\n> -  `DontEatMyContent` `Return-YouTube-Dislikes` `Open in YouTube (Safari Extension)` `VolumeBoostYT`\r\n\r\n> [!WARNING]\r\n> -  21.34.3+ builds require iOS 17+ now.",
       "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YouTube.png",
       "tintColor": "FF0000",
       "isLanZouCloud": 0,
-      "size": 142889585,
+      "size": 142897146,
       "type": 1,
       "appPermissions": {
         "entitlements": [
