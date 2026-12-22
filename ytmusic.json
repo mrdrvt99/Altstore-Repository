@@ -63,7 +63,7 @@
       "versionDate": "2026-12-19T23:25:03Z",
       "versionDescription": "YTMACE 0.2.0 | YouTube Music 9.51.1",
       "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.0/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa",
-      "size": 106334866,
+      "size": 106345655,
       "localizedDescription": "YTMACE 0.2.0 | YouTube Music 9.51.1 | YTMACE_0.2.0_YouTubeMusic_9.51.1\n\nWhat's new:\n• Built on YouTube Music 9.51\n• Experiments: turn YouTube Music's test features on or off, with search and topic filters (Settings › Experiments)\n• Save Cover: hold the artwork in the player to save the album art to Photos (Player)\n• Low Contrast: softer text and icons in dark mode, in gray or a color you pick (Appearance)\n• iPhone Duo Layout: pages are no longer cut off by the clock column (Appearance)\n• iPhone Duo System Tab Bar: show the tabs in the side bar next to the clock (Appearance)\n\nFixed:\n• Mini player sitting a whole tab bar too high on some iPhones\n• + New button in Library hidden behind the mini player\n• Download button doing nothing on some accounts\n• Glass tab bar showing the wrong tab selected after quick drags\n• Renamed tabs showing up blank\n\nThe IPA is built on YouTube Music 9.51 and needs iOS 17 or newer.",
       "iconURL": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/assets/YTMusic.png",
       "tintColor": "FF0000",
@@ -74,7 +74,7 @@
           "date": "2026-12-19T23:25:03Z",
           "localizedDescription": "YTMACE 0.2.0 | YouTube Music 9.51.1 | YTMACE_0.2.0_YouTubeMusic_9.51.1\n\nWhat's new:\n• Built on YouTube Music 9.51\n• Experiments: turn YouTube Music's test features on or off, with search and topic filters (Settings › Experiments)\n• Save Cover: hold the artwork in the player to save the album art to Photos (Player)\n• Low Contrast: softer text and icons in dark mode, in gray or a color you pick (Appearance)\n• iPhone Duo Layout: pages are no longer cut off by the clock column (Appearance)\n• iPhone Duo System Tab Bar: show the tabs in the side bar next to the clock (Appearance)\n\nFixed:\n• Mini player sitting a whole tab bar too high on some iPhones\n• + New button in Library hidden behind the mini player\n• Download button doing nothing on some accounts\n• Glass tab bar showing the wrong tab selected after quick drags\n• Renamed tabs showing up blank\n\nThe IPA is built on YouTube Music 9.51 and needs iOS 17 or newer.",
           "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.0/YTMACE_0.2.0_YouTubeMusic_9.51.1.ipa",
-          "size": 106334866,
+          "size": 106345655,
           "minOSVersion": "17.0"
         },
         {
