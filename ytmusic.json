@@ -72,25 +72,9 @@
         {
           "version": "0.2.1",
           "date": "2026-12-23T21:47:40Z",
-          "localizedDescription": "YTMACE 0.2.1 | YouTube Music Unknown | YTMACE_0.2.1_YouTubeMusic_9.51.1_ios17\n\nWhat's new:\n• iOS 15 and 16 support: the tweak now works on YouTube Music 8.21.3 (the last version for iOS 15) and 9.39.2 (the last for iOS 16)\n• iOS 16 IPA built on YouTube Music 9.39.2\n• Translate Lyrics: the Translate button in Lyrics works without Premium, with romanization for Korean, Japanese and other scripts (Player)\n\nFixed:\n• Tapping the lock screen player or Dynamic Island not opening the app when sideloaded\n• Now Playing showing in the Dynamic Island while the app is open with Background Play on\n• Speed button always showing 1x\n• Mini player sitting too high on some layouts\n\nTwo IPAs are published. Use the 9.51.1 one unless you're on iOS 16. On iOS 15, use the tweak package with YouTube Music 8.21.3.",
-          "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1_ios17.ipa",
-          "size": 106358590,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-23T21:47:40Z",
           "localizedDescription": "YTMACE 0.2.1 | YouTube Music 9.51.1 | YTMACE_0.2.1_YouTubeMusic_9.51.1\n\nWhat's new:\r\n• iOS 15 and 16 support: the tweak now works on YouTube Music 8.21.3 (the last version for iOS 15) and 9.39.2 (the last for iOS 16)\r\n• iOS 16 IPA built on YouTube Music 9.39.2\r\n• Translate Lyrics: the Translate button in Lyrics works without Premium, with romanization for Korean, Japanese and other scripts (Player)\r\n\r\nFixed:\r\n• Tapping the lock screen player or Dynamic Island not opening the app when sideloaded\r\n• Now Playing showing in the Dynamic Island while the app is open with Background Play on\r\n• Speed button always showing 1x\r\n• Mini player sitting too high on some layouts\r\n\r\nTwo IPAs are published. Use the 9.51.1 one unless you're on iOS 16. On iOS 15, use the tweak package with YouTube Music 8.21.3.",
           "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
           "size": 106362885,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.2.1",
-          "date": "2026-12-23T18:57:35Z",
-          "localizedDescription": "YTMACE 0.2.1 | YouTube Music Unknown | YTMACE_0.2.1_YouTubeMusic_9.39.2_ios16\n\nWhat's new:\n• iOS 15 and 16 support: the tweak now works on YouTube Music 8.21.3 (the last version for iOS 15) and 9.39.2 (the last for iOS 16)\n• iOS 16 IPA built on YouTube Music 9.39.2\n• Translate Lyrics: the Translate button in Lyrics works without Premium, with romanization for Korean, Japanese and other scripts (Player)\n\nFixed:\n• Tapping the lock screen player or Dynamic Island not opening the app when sideloaded\n• Now Playing showing in the Dynamic Island while the app is open with Background Play on\n• Speed button always showing 1x\n• Mini player sitting too high on some layouts\n\nTwo IPAs are published. Use the 9.51.1 one unless you're on iOS 16. On iOS 15, use the tweak package with YouTube Music 8.21.3.",
-          "downloadURL": "https://github.com/mrdrvt99/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.39.2_ios16.ipa",
-          "size": 101786649,
           "minOSVersion": "17.0"
         },
         {
